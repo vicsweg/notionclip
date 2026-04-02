@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notion 资讯库配置</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card options">
+      <h1>Notion 资讯库配置</h1>
+      <p class="hint">请填写 Notion 集成密钥和数据库 ID（不是页面链接）。</p>
+
+      <label for="token">Notion Integration Token</label>
+      <input id="token" type="password" placeholder="secret_xxx" autocomplete="off" />
+
+      <label for="databaseId">Database ID</label>
+      <input id="databaseId" type="text" placeholder="32位或36位 UUID" autocomplete="off" />
+
+      <p class="hint small">
+        数据库属性名需包含：<strong>标题</strong>（Title 类型）和 <strong>链接</strong>（URL 类型）。
+      </p>
+
+      <button id="saveConfigBtn" type="button">保存配置</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="options.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Notion 资讯库一键采集",
+  "description": "将当前页面标题和链接一键写入 Notion 资讯库。",
+  "version": "1.0.0",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "host_permissions": ["https://api.notion.com/*"],
+  "action": {
+    "default_title": "发送到 Notion",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
