@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notion 资讯库采集</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Notion 资讯库采集</h1>
+      <p class="hint">把当前页面标题和链接写入你的 Notion 资讯库。</p>
+      <button id="saveBtn" type="button">保存当前页面</button>
+      <button id="openOptionsBtn" class="secondary" type="button">打开配置</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
